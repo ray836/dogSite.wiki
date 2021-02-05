@@ -19,4 +19,4 @@ V2:
 * Breeder Page
 
 V3:
-* breeder Anilitics Page
+* breeder Analytics Page
